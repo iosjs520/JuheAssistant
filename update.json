@@ -1,9 +1,9 @@
 {
-  "version": "3.2.15",
-  "build": 43,
-  "notes": "铃声统一登记为电话铃声\n旧提示音登记进铃声页自动修复\n不用删了重导",
-  "ipaURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.15/JuheAssistant-3.2.15-unsigned.ipa",
-  "ipaSHA256": "c104223135141edac2b912f95f177688b69ac2d2cb832810c5585d8b05d75f9d",
+  "version": "3.2.16",
+  "build": 44,
+  "notes": "设置加关于 App 介绍页\n介绍这个 App 能做什么、边界在哪",
+  "ipaURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.16/JuheAssistant-3.2.16-unsigned.ipa",
+  "ipaSHA256": "31db87e22ae7cb5cd7a4263df4b24af03bf1cc633b3b39c80b9f20c91d312feb",
   "configURL": "https://raw.githubusercontent.com/iosjs520/JuheAssistant/main/config.json",
   "configSHA256": "02da02c42b2a1e0dda134ceadba52f2825d871bafbc85c3307907e4ebeb1cbad"
 }
