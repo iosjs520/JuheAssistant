@@ -1,9 +1,9 @@
 {
-  "version": "3.2.12",
-  "build": 40,
-  "notes": "新增系统铃声：首页进系统铃声，选音频导入为铃声不用电脑（超40秒截前40秒）。导入后去设置声音与触感看，没出现注销/重启再看。",
-  "ipaURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.12/JuheAssistant-3.2.12-unsigned.ipa",
-  "ipaSHA256": "5428200beabb4b37544acdf3222e9fa98c708b3b6ce68e990078403711f1a48c",
+  "version": "3.2.13",
+  "build": 41,
+  "notes": "铃声导入修复，点铃声文件能选了\n打开自动提示更新，不用手动检查\n更新弹窗写清更新了什么",
+  "ipaURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.13/JuheAssistant-3.2.13-unsigned.ipa",
+  "ipaSHA256": "caa429f00b45e2da383ce7dd8e276b4ed6af50f7c30f81d3b163b474b7f8f2f1",
   "configURL": "https://raw.githubusercontent.com/iosjs520/JuheAssistant/main/config.json",
   "configSHA256": "02da02c42b2a1e0dda134ceadba52f2825d871bafbc85c3307907e4ebeb1cbad"
 }
