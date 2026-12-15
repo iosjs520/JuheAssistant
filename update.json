@@ -1,9 +1,9 @@
 {
-  "version": "3.2.18",
-  "build": 46,
-  "notes": "数据安全修复版\n关 SQLite 原库写回、恢复覆盖、去重删除\n备份双向校验，恢复演练六分类\n重复文件全量比对，目录删除先备份\n全部功能保留",
-  "ipaURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.18/JuheAssistant-3.2.18-unsigned.ipa",
-  "ipaSHA256": "0334a22e51eda21d678bce42f41b6a2eff93e11962696c78637f601a8c7e2c4e",
+  "version": "3.2.19",
+  "build": 47,
+  "notes": "授权 none 修复版\n没开 iCloud Drive 也能授权，不用再去开 iCloud\n连接断了自动重连，不再卡 8 秒\n电池/铃声失败提示说人话\n全部功能保留",
+  "ipaURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.19/JuheAssistant-3.2.19-unsigned.ipa",
+  "ipaSHA256": "07a42a5caec0b7c93283ac40d7726492dcb022ab2754a11afad1bb43d40ce9e8",
   "configURL": "https://raw.githubusercontent.com/iosjs520/JuheAssistant/main/config.json",
   "configSHA256": "02da02c42b2a1e0dda134ceadba52f2825d871bafbc85c3307907e4ebeb1cbad"
 }
