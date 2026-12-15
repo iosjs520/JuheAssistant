@@ -42,7 +42,14 @@
 
 ## 截图
 
-真机截图整理中，待补（首页 / 状态栏 / 应用容器 / 系统铃声）。
+<p align="center">
+  <img src="docs/screenshots/home.jpg" width="200" alt="首页">
+  <img src="docs/screenshots/apps.jpg" width="200" alt="应用列表">
+  <img src="docs/screenshots/app-detail.jpg" width="200" alt="应用详情">
+  <img src="docs/screenshots/clean.jpg" width="200" alt="清理">
+</p>
+
+<p align="center">首页 · 应用列表 · 应用详情 · 清理（iPhone 17 Pro Max / iOS 27.0.1 真机）</p>
 
 ## 下载
 
