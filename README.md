@@ -29,6 +29,11 @@
 | 数据库与文件 | SQLite 只读查看 + 导出一致副本、Hex 分页查看/搜索/改字节、压缩解压（防路径穿越） |
 | 重复文件 | 流式全量 SHA-256 比对，只查看不删除 |
 | 设备 | 设备信息、电池健康（最大容量/循环次数）、远程更新（SHA-256 校验） |
+| 数据迁移 | 源 App → 目标 App 数据迁移向导：预览清单、自动备份目标、逐文件 SHA 校验写入、失败回滚/一键回滚（钥匙串迁不过去） |
+| 插件查看提取 | 导入 IPA/deb 查看注入痕迹与插件列表，单个提取分享、多选打包 zip 导出（只处理导入文件） |
+| IPA 信息 | 导入 IPA 一屏看图标/Bundle/版本/最低系统/架构/cryptid 加密状态/描述文件团队与到期/entitlements/URL schemes/权限声明/扩展列表 |
+| 授权钥匙 | 沙盒 Token 导入/导出：粘贴外部凭证持久化并自动兑换，本机授权后可显式签发复制（等于三根目录读写权，勿外发） |
+| 界面 | 五 Tab（首页/应用/工具/清理/设置）原生简洁 UI，底部原生 Tab 栏在 iOS 27 真机自动呈现系统液态玻璃 |
 
 ## 安全
 
@@ -45,11 +50,11 @@
 <p align="center">
   <img src="docs/screenshots/home.jpg" width="200" alt="首页">
   <img src="docs/screenshots/apps.jpg" width="200" alt="应用列表">
-  <img src="docs/screenshots/app-detail.jpg" width="200" alt="应用详情">
-  <img src="docs/screenshots/clean.jpg" width="200" alt="清理">
+  <img src="docs/screenshots/tools.jpg" width="200" alt="工具">
+  <img src="docs/screenshots/settings.jpg" width="200" alt="设置">
 </p>
 
-<p align="center">首页 · 应用列表 · 应用详情 · 清理（iPhone 17 Pro Max / iOS 27.0.1 真机）</p>
+<p align="center">首页 · 应用 · 工具 · 设置（v3.2.26 模拟器 iOS 18.2 截图；底部液态玻璃为 iOS 27 真机系统效果，模拟器不呈现）</p>
 
 ## 下载
 
@@ -59,6 +64,7 @@
 
 - [lostfnm / Simon Münch — hotd0g](https://github.com/lostfnm/hotd0g)（GPL-3.0）
 - [huami1314 — Facet](https://github.com/huami1314/Facet)：状态栏档案格式与注销时序对照（GPL-3.0），编码器自实现，UI 自有设计
+- [huami1314 — Facet / BattLab](https://github.com/huami1314/Facet)：授权钥匙的沙盒 Token 原理参照其做法，界面与命名为聚合助手自有设计
 - NeoSpring 注销原理（neonmodder123 / skadz108 / rooootdev）
 
 ## 许可证
