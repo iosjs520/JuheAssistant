@@ -1,9 +1,9 @@
 {
-  "version": "3.2.26",
-  "build": 54,
-  "notes": "五 Tab 原生简洁 UI，底部 iOS 27 自动液态玻璃\n新增数据迁移向导、插件查看提取、IPA 信息、授权钥匙\n铃声登记修复、Library 授权路线优化、删电池硬编码\n全部原有功能保留",
-  "ipaURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.26/JuheAssistant-3.2.26-unsigned.ipa",
-  "ipaSHA256": "3c0745467964b0228bce19484453f525b973bf847cec6305fb739f268103c9a6",
+  "version": "3.2.31",
+  "build": 59,
+  "notes": "新增网络诊断：公网IP/归属、TCP计时、DNS、TLS证书、端口连通，一键报告\n大备份导出支持ZIP64，不再崩溃\n清理勾选/预演提示、SQLite副本编辑、更新器与界面修复",
+  "ipaURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.31/JuheAssistant-3.2.31-unsigned.ipa",
+  "ipaSHA256": "6005c964e86f38d0bc84cbdc22fb7245b8b562c4cbdbc1c0cc7e0167f608ab86",
   "configURL": "https://raw.githubusercontent.com/iosjs520/JuheAssistant/main/config.json",
   "configSHA256": "02da02c42b2a1e0dda134ceadba52f2825d871bafbc85c3307907e4ebeb1cbad"
 }
